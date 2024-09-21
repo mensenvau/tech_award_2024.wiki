@@ -6,7 +6,7 @@ This platform aggregates job listings from Telegram channels and external job bo
 
 ## Table of Contents
 
-1. [Jobgram Documentation](./Jobgram Documentation)
+1. [Jobgram Documentation](./Jobgram-Documentation)
 2. [Functional Requirements](./Functional-Requirements)
 3. [Non-Functional Requirements](./Non-Functional-Requirements)
 4. [Technology Stack](./Technology-Stack)
