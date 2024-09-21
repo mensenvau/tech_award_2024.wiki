@@ -1,5 +1,3 @@
-# Functional Requirements
-
 ## 1. Automated Job Listing Aggregation from Telegram and Job Websites
 
 **Overview**  
