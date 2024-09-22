@@ -12,11 +12,6 @@ The platform serves as a **unified job search solution** where job listings are 
 
 - **Short-Term Job Search**: Users can find and apply for short-term jobs (1 to 7 days) with immediate response and confirmation.
 
-- **Smart Notifications**: Personalized job alerts sent to users based on their preferences and location, delivered in real-time via push notifications or Telegram.
-
-- **User Profiles and Dashboard**: Job seekers can create profiles, track their applications, and save jobs, while employers can post jobs, track candidates, and manage their listings.
-
-- **Direct Job Posting for Employers**: Employers can easily post jobs and pay for promotions or featured listings through secure payment gateways.
 
 ---
 
@@ -44,8 +39,6 @@ The platform integrates with multiple external services to enhance functionality
 
 - **Telegram API**: For collecting job posts from Telegram channels and sending notifications.
 - **Eskiz.uz**: SMS-based authentication for user registration and login.
-- **Click and Payme**: Payment gateways for handling employer payments and job promotion services.
-- **Google Maps API**: Provides geolocation features for location-based job searches.
 
 You can read more about each integration in the [Integrations](./Integrations) section.
 
